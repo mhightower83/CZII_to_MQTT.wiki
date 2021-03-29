@@ -1,0 +1,1 @@
+The 16 bit CRC is based on that used for MODBUS.
